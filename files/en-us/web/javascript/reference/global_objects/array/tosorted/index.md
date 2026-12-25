@@ -19,7 +19,7 @@ toSorted(compareFn)
 ### Parameters
 
 - `compareFn` {{optional_inline}}
-  - : A function that determines the order of the elements. If omitted, the array elements are converted to strings, then sorted according to each character's Unicode code point value. See {{jsxref("Array/sort", "sort()")}} for more information.
+  - : A function that determines the order of the elements. If omitted, the array elements are converted to strings, then sorted by lexicographically comparing their sequences of UTF-16 [code unit](/en-US/docs/Glossary/Code_unit) values. See {{jsxref("Array/sort", "sort()")}} for more information.
 
 ### Return value
 

@@ -543,7 +543,7 @@ There are many reasons why you should not use JavaScript operators like `===` or
 
 - Irrelevant orthographic variants: For example, in English, "naïve" and "naive" are just alternative spellings of the same word and should be treated as equal.
 - Ignoring case: Often, you want to ignore case when comparing strings. For example, "apple" and "Apple" should be treated as equal.
-- Unicode code point order doesn't make sense: Comparison operators like `>` compare by Unicode code point order, which is not the same as the order of characters in a dictionary. For example, "ï" comes after "z" in code point order, but you would want it to be ordered next to "i" in a dictionary.
+- UTF-16 code unit order doesn't make sense: Comparison operators like `>` compare strings by their UTF-16 [code unit](/en-US/docs/Glossary/Code_unit) values, which is not the same as the order of characters in a dictionary. For example, "ï" comes after "z" in code unit order, but you would want it to be ordered next to "i" in a dictionary.
 - Unicode normalization: The same character may have multiple representations in Unicode. For example, "ñ" can be represented as a single character or as "n" followed by a combining tilde. (See {{jsxref("String.prototype.normalize()")}}.) These should be treated as equal.
 - Number comparison: Numbers in strings should be compared as numbers, not as strings. For example, you would want "test-10" to come after "test-2".
 
